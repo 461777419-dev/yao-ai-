@@ -1,0 +1,5 @@
+*.bak
+*.zip
+*.zip.sha256
+work/
+__pycache__/
